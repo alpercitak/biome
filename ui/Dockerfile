@@ -1,4 +1,4 @@
-FROM oven/bun:1.3.14 AS builder
+FROM oven/bun:1.4.5 AS builder
 WORKDIR /app
 
 COPY ui/package.json ui/bun.lock ./
